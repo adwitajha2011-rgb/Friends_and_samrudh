@@ -10,7 +10,3 @@ void competition_initialize() {}
 
 void autonomous() {}
 
-void opcontrol() {
-//insert code drive code here
-
-}
