@@ -1,4 +1,6 @@
 #include "drivecode/objects.hpp"
+#include "main.h"
+using namespace std;
 
 //Left motors 
 pros::Motor left_1 (1, pros::MotorGears::blue);
