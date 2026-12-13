@@ -1,21 +1,21 @@
 #include "drivecode/objects.hpp"
 #include "main.h"
-using namespace std;
 
 //Left motors 
-pros::Motor left_1 (1, pros::MotorGears::blue);
-pros::Motor left_2 (2, pros::MotorGears::blue);
-pros::Motor left_3 (3, pros::MotorGears::blue);
+// pros::Motor left_1 (-2, pros::MotorGears::blue);
+// pros::Motor left_2 (-5, pros::MotorGears::blue);
+// pros::Motor left_3 (3, pros::MotorGears::blue);
 
-pros::MotorGroup left_group({1, 2, 3}, pros::MotorGears::blue);
+pros::Controller controller(pros::E_CONTROLLER_MASTER);
+
+pros::MotorGroup left_group({1,4,0}, pros::MotorGears::blue);
 
 //Right motors 
-pros::Motor right_1 (-4, pros::MotorGears::blue);
-pros::Motor right_2 (-5, pros::MotorGears::blue);
-pros::Motor right_3 (-6, pros::MotorGears::blue);
+// pros::Motor right_1 (-8, pros::MotorGears::blue);
+// pros::Motor right_2 (-10, pros::MotorGears::blue);
+// pros::Motor right_3 (7, pros::MotorGears::blue);
 
-pros::MotorGroup right_group({-4, -5, -6}, pros::MotorGears::blue);
-
+pros::MotorGroup right_group({7,10,0}, pros::MotorGears::blue);
 
 //Drivetrain 
 lemlib::Drivetrain drivetrain (

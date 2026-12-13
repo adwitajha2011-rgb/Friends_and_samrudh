@@ -2,7 +2,7 @@
 #include "drivecode/objects.hpp"
 
 //Motors
-pros::Motor intake_motor(7,pros::MotorGears::blue);
+pros::Motor intake_motor(19,pros::MotorGears::blue);
 
 
 //Intake control
