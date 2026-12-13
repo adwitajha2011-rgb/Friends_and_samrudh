@@ -3,7 +3,7 @@
 #include "drivecode/intake.hpp"
 #include "liblvgl/llemu.hpp"
 #include "drivecode/lift.hpp"
-using namespace std;
+
 
 
 void on_center_button() {
@@ -39,7 +39,6 @@ void opcontrol() {
     
     	intake_control();
 		lift_control();
-       //updateDriveSync();
        pros::delay(10);
     }
 }

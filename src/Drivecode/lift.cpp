@@ -1,7 +1,7 @@
 #include "drivecode/lift.hpp"
 #include "drivecode/objects.hpp"
 
-pros::Motor lift_motor(12,pros::MotorGears::green);
+pros::Motor lift_motor(12,pros::MotorGears::red);
 
 const double LIFT_DOWN = 0.0;
 const double LIFT_UP = 600.0;
